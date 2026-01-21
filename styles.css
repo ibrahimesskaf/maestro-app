@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background: linear-gradient(135deg, #000000, #1a0000);
+  color: #fff;
+  min-height: 100vh;
+}
+.header {
+  background: rgba(0,0,0,0.8);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ff0000;
+}
+.header h1 {
+  color: #ff3333;
+  font-size: 1.8rem;
+}
+.status {
+  color: #00cc66;
+  font-weight: bold;
+}
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  background: #0a0a0a;
+  gap: 5px;
+  padding: 0 10px;
+}
+.tab {
+  padding: 15px 20px;
+  background: #111;
+  color: #ff6666;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s;
+}
+.tab:hover, .tab.active {
+  background: #ff0000;
+  color: white;
+}
+.content {
+  padding: 30px;
+  min-height: calc(100vh - 140px);
+}
+.tab-content {
+  display: none;
+}
+.tab-content.active {
+  display: block;
+}
+h2 {
+  color: #ff3333;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #ff6666;
+  padding-bottom: 10px;
+}
+.card {
+  background: rgba(30,0,0,0.7);
+  border: 1px solid #ff6666;
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 600px;
+}
+.btn {
+  background: linear-gradient(135deg, #ff0000, #ff6600);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+}
+#aiInput {
+  width: 100%;
+  padding: 10px;
+  background: #222;
+  color: white;
+  border: 1px solid #ff6666;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+#aiResponse {
+  margin-top: 15px;
+  padding: 10px;
+  background: rgba(0,50,0,0.3);
+  border-radius: 5px;
+}
+.maestro-card {
+  background: linear-gradient(135deg, rgba(255,0,0,0.2), transparent);
+  border-color: #ffcc00;
+}
+.maestro-btn {
+  background: linear-gradient(135deg, #ffcc00, #ff9900);
+  color: #000;
+}
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  z-index: 1000;
+}
+.modal-content {
+  background: #111;
+  margin: 10% auto;
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  border: 2px solid #ff6666;
+  border-radius: 15px;
+}
+#apiKey {
+  width: 100%;
+  padding: 12px;
+  background: #222;
+  color: white;
+  border: 1px solid #ff6666;
+  border-radius: 8px;
+  margin: 15px 0;
+}

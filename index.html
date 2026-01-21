@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MAESTRO - ַבהÙַד ַב׀ßם</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>?? MAESTRO</h1>
+    <div class="status">??? ַבֽדַםֹ: הװ״ֹ | ?? ַבֵםַַֿׁÊ: $1Q/װוׁ</div>
+  </header>
+  <nav class="tabs">
+    <button class="tab active" data-tab="trading">?? ַבÊַֿזב</button>
+    <button class="tab" data-tab="marketing">?? ַבÊ׃זםÞ</button>
+    <button class="tab" data-tab="programming">?? ַבָׁדֹּ</button>
+    <button class="tab" data-tab="cybersecurity">?? ַבֳדה ַב׃םַָׁהם</button>
+    <button class="tab" data-tab="gaming">?? ַבֳבÚַָ</button>
+    <button class="tab" data-tab="anime">?? ַבֳהדם</button>
+    <button class="tab" data-tab="ai">?? ַב׀ßֱַ ַבַױ״הַÚם</button>
+    <button class="tab" data-tab="maestro">?? ַבדַם׃Êׁז</button>
+  </nav>
+  <main class="content">
+    <!-- ַבÊַֿזב -->
+    <section id="trading" class="tab-content active">
+      <h2>?? ַבÊַֿזב ַב׀ßם</h2>
+      <div class="card">
+        <p>ÊÚבד דה ַבױÝׁ ֵבל ַבַֽÊַׁÝ דÚ דַֽßם TradingView.</p>
+        <button class="btn" onclick="startTrading()">ֳַָֿ ַבדַֽßַֹ</button>
+      </div>
+    </section>
+    <!-- ַבÊ׃זםÞ -->
+    <section id="marketing" class="tab-content">
+      <h2>?? ַבÊ׃זםÞ ַבׁÞדם</h2>
+      <div class="card">
+        <p>ֳהװֶ דÊּׁß ַבֵבßÊׁזהם זֳַָֿ ַבָםÚ Ýזׁנַ.</p>
+        <button class="btn" onclick="createStore()">ֳהװֶ דÊּׁß</button>
+      </div>
+    </section>
+    <!-- ַבָׁדֹּ -->
+    <section id="programming" class="tab-content">
+      <h2>?? ַבָׁדֹּ</h2>
+      <div class="card">
+        <p>ÊÚברד ַבָׁדֹּ Úָׁ דװַׁםÚ Úדבםֹ.</p>
+        <button class="btn" onclick="startCoding()">ֳַָֿ ַבָׁדֹּ</button>
+      </div>
+    </section>
+    <!-- ַבֳדה ַב׃םַָׁהם -->
+    <section id="cybersecurity" class="tab-content">
+      <h2>?? ַבֳדה ַב׃םַָׁהם</h2>
+      <div class="card">
+        <p>ַ־Êָׁ דוַַׁÊß Ýם ד־Êָׁ ֲדה.</p>
+        <button class="btn" onclick="enterLab()">ַֿ־ב ַבד־Êָׁ</button>
+      </div>
+    </section>
+    <!-- ַבֳבÚַָ -->
+    <section id="gaming" class="tab-content">
+      <h2>?? ױהַÚֹ ַבֳבÚַָ</h2>
+      <div class="card">
+        <p>״זׁ בÚָÊß ַבֳזבל זַהװׁוַ Úבל ַבדÊַּׁ.</p>
+        <button class="btn" onclick="createGame()">ֳַָֿ ַבדװׁזÚ</button>
+      </div>
+    </section>
+    <!-- ַבֳהדם -->
+    <section id="anime" class="tab-content">
+      <h2>?? ֵהÊַּ ַבֳהדם</h2>
+      <div class="card">
+        <p>ֳהװֶ ֳהדםß ַב־ַױ ַָ׃Ê־ַֿד ַב׀ßֱַ ַבַױ״הַÚם.</p>
+        <button class="btn" onclick="createAnime()">ֵהÊַּ ַבֳהדם</button>
+      </div>
+    </section>
+    <!-- ַב׀ßֱַ ַבַױ״הַÚם -->
+    <section id="ai" class="tab-content">
+      <h2>?? ַבד׃ַÚֿ ַב׀ßם</h2>
+      <div class="card">
+        <input type="text" id="aiInput" placeholder="ַ׃ֳבהם ֳם װםֱ..." />
+        <button class="btn" onclick="askAI()">ֵׁ׃ַב</button>
+        <div id="aiResponse"></div>
+      </div>
+    </section>
+    <!-- ַבדַם׃Êׁז -->
+    <section id="maestro" class="tab-content">
+      <h2>?? הÙַד ַבדַם׃Êׁז</h2>
+      <div class="card maestro-card">
+        <p>? Êד ַבÊֽÞÞ: ֳהÊ ַבדַבß!</p>
+        <p>• דבםַׁ ׀ßֱַ ַױ״הַÚם םÚדב הםַָֹנ Úהß</p>
+        <p>• ַבֵםַַֿׁÊ: $1 ßזַֿׁםבםזה/װוׁ</p>
+        <p>• ַבֽדַםֹ: 10 Êׁםבםזה ׀ßֱַ ַױ״הַÚם</p>
+        <button class="btn maestro-btn" onclick="withdrawEarnings()">׃ָֽ ַבֳַָֽׁ</button>
+      </div>
+    </section>
+  </main>
+  <div id="ownerLogin" class="modal">
+    <div class="modal-content">
+      <h3>?? בזֹֽ ַבÊֽßד ַב־ַױֹ ַָבדַבß</h3>
+      <input type="password" id="apiKey" placeholder="ֳֿ־ב ׁדׂ API ַב־ַױ ָß" />
+      <button class="btn" onclick="verifyOwner()">ֿ־זב</button>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
